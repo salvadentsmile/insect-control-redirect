@@ -1,0 +1,11 @@
+
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://insect-control.md/$1",
+      "permanent": true
+    }
+  ]
+}
+
