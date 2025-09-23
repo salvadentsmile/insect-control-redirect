@@ -1,11 +1,21 @@
-
 {
   "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://insectcontrol.md/$1",
-      "permanent": true
-    }
+    { "source": "/", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/index.html", "destination": "https://insectcontrol.md/", "permanent": true },
+
+    { "source": "/dezinsectie-moldova", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/deratizare-moldova", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/dezinfectie-moldova", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/blog", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/contacte", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/despre-servicii-ddd", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/de-ce-mustele-prezinta-un-adevarat-risc-de-infectie", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/cum-scapam-de-viespi-prin-ce-sunt-viespile-periculoase", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/cum-scapam-de-plosnita-marmorata-este-periculoasa", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/de-ce-sunt-periculosi-puricii-afla-cum-poti-scapa-de-purici", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/cum-scap-de-plosnitele-de-pat", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/cum-scapam-de-gandaci-de-bucatarie-caracteristicile-gandacilor-de-bucatarie", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/cum-pot-scapa-de-furnici", "destination": "https://insectcontrol.md/", "permanent": true },
+    { "source": "/deratizare-soareci-si-sobolani-afla-cum-poti-scapa", "destination": "https://insectcontrol.md/", "permanent": true }
   ]
 }
-
