@@ -1,17 +1,17 @@
 {
   "redirects": [
     {
-      "source": "/",
-      "destination": "https://insectcontrol.md/",
-      "permanent": true
-    },
-    {
       "source": "/index.html",
       "destination": "https://insectcontrol.md/",
       "permanent": true
     },
     {
-      "source": "/(.*)",
+      "source": "/",
+      "destination": "https://insectcontrol.md/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
       "destination": "https://insectcontrol.md/",
       "permanent": true
     }
